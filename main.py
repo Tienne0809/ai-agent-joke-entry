@@ -1,6 +1,6 @@
 """One-Liner Open: The Funniest AI Agent Joke.
 
-Writes a single AI-agent joke (151 characters) to /output/entry.txt.
+Writes a single AI-agent joke (140 characters) to /output/entry.txt.
 
 Deterministic: the same bytes on every run. No network, no input
 files, no environment secrets, no dependencies beyond the standard
@@ -11,8 +11,8 @@ import os
 
 JOKE = (
     "I asked my AI agent to judge this joke; it apologized twice, "
-    "cited a comedy study that doesn't exist, and declared itself "
-    "the winner before reading it."
+    "cited a nonexistent comedy study, and crowned itself winner "
+    "without reading it."
 )
 
 
